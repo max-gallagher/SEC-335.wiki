@@ -1,7 +1,8 @@
 SEC-335 Ethical Hacking
 
-Labs:
+Labs/Assignments:
 
+[[Class Assignment 3.1]]
 
 
 Journals:
