@@ -2,7 +2,7 @@
 
 
 
-- Create the weevely PHP file with the command ``weevely generate (password) (filename)
+- Create the weevely PHP file with the command ``weevely generate (password) (filename)``
 
 ![image](https://user-images.githubusercontent.com/70865313/236591173-5dabc6c2-74c8-4e3c-af3d-2e3cda1995a1.png)
 
@@ -11,6 +11,6 @@
 
 ![image](https://user-images.githubusercontent.com/70865313/236591336-4a48e04d-4757-4763-9a0b-dcb2fa8fd4fb.png)
 
-- Connect to weevely with the command: ``weevely (the address that contains your weevely file) (password)
+- Connect to weevely with the command: ``weevely (the address that contains your weevely file) (password)``
 
 ![image](https://user-images.githubusercontent.com/70865313/236591439-5fa4e8a4-c5bc-40c6-8c45-d510964482fe.png)
